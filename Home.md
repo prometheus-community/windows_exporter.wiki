@@ -1,1 +1,1 @@
-Welcome to the wmi_exporter wiki!
+Welcome to the windows_exporter wiki!
