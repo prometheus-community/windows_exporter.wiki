@@ -6,7 +6,7 @@ Snapshot builds provide an easy way to access the latest builds of the `windows_
 ### Quick Access
 You can directly download the latest snapshot build using the following link:
 
-[[Download Snapshot Build](https://nightly.link/prometheus-community/windows_exporter/workflows/release.yml/master/windows_exporter_binaries.zip)](https://nightly.link/prometheus-community/windows_exporter/workflows/release.yml/master/windows_exporter_binaries.zip)
+[Download Snapshot Build](https://nightly.link/prometheus-community/windows_exporter/workflows/release.yml/master/windows_exporter_binaries.zip)
 
 ## How to Manually Download a Snapshot Build
 If you prefer to download the snapshot build manually, follow these steps:
