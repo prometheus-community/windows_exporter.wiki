@@ -11,7 +11,7 @@ You can directly download the latest snapshot build using the following link:
 ## How to Manually Download a Snapshot Build
 If you prefer to download the snapshot build manually, follow these steps:
 
-1. Open the [[GitHub Actions page](https://github.com/prometheus-community/windows_exporter/actions/workflows/release.yml?query=branch%3Amaster+is%3Asuccess)](https://github.com/prometheus-community/windows_exporter/actions/workflows/release.yml?query=branch%3Amaster+is%3Asuccess).
+1. Open the [GitHub Actions page](https://github.com/prometheus-community/windows_exporter/actions/workflows/release.yml?query=branch%3Amaster+is%3Asuccess).
 
 2. In the "Actions" table, locate the first row (corresponding to the most recent successful build on the `master` branch) and click on the bold text in the first column.
 
